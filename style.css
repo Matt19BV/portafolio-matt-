@@ -1,0 +1,479 @@
+
+/* =========================================
+   1. VARIABLES Y RESET GENERAL
+   ========================================= */
+
+:root {
+    --fuente-base: system-ui, -apple-system, sans-serif;
+    --fuente-decorativa: "Playwrite FR Moderne", cursive;
+    --color-texto-oscuro: #000000;
+    --color-hover: #f71111;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: var(--fuente-base);
+}
+
+body {
+    background-repeat: no-repeat;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4));
+    background-size: cover; /* <--- para que la imagen cubra toda la pantalla */
+    position: relative;
+    background-position: center;
+    background-attachment: fixed; /* <--- para que el fondo se quede quieto aunque hagas scroll  */
+    font-family: var(--fuente-base);
+    line-height: 1.6; /*define el espaciado entre líneas del texto para mejorar la legibilidad */
+
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("https://img.magnific.com/vector-gratis/fondo-moderno-abstracto-fondo-cortado-papel-ilustracion-vectorial_474888-6855.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.5;
+    z-index: -1;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================================
+   SECCIÓN HERO (PORTADA DE BIENVENIDA)
+   ========================================= */
+
+section.hero {
+    max-width: 900px;
+    width: calc(100% - 32px);
+    margin: 25px auto 30px;
+    padding: 36px 28px;
+    border-radius: 30px;
+    border: 3px solid #000;
+    background: linear-gradient(135deg, rgba(255, 193, 37, 0.92), rgba(32, 178, 170, 0.92));
+    text-align: center;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.hero-etiqueta {
+    border: 3px solid;
+    display: inline-block;
+    background-color: white;
+    color: black;
+    font-size: 0.85rem;
+    font-weight: bold;
+    padding: 0.3rem 0.9rem;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.hero-titulo {
+    font-family: var(--fuente-decorativa);
+    font-size: 2rem;
+    color: blue;
+    margin-bottom: 12px;
+}
+
+.hero-descripcion {
+    max-width: 650px;
+    margin: 0 auto 22px;
+    color: var(--color-texto-oscuro);
+    font-size: 1.05rem;
+}
+
+.hero-botones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.btn-hero {
+    padding: 0.65rem 1.4rem;
+    border-radius: 35px;
+    font-weight: bold;
+    border: 2px solid #000;
+    display: inline-block;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-primario {
+    background-color: rgba(29, 67, 238, 0.85);
+    color: #fff;
+}
+
+.btn-secundario {
+    background-color: rgba(29, 67, 238, 0.85);
+    color: #fff;
+}
+
+.btn-hero:hover {
+    transform: scale(1.08);
+    background-color: #000;
+    color: #ffc125;
+}
+
+/* =========================================
+   2. ENCABEZADO Y MENÚ DE NAVEGACIÓN
+   ========================================= */
+
+header {
+    margin: 20px auto;
+    max-width: 900px;
+    width: calc(100% - 32px);
+    background: linear-gradient(to bottom, #ffc125, #20b2aa);
+    border-radius: 35px;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo {
+    text-align: center;
+    color: blue;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.headerbar {
+    padding: 1rem;
+}
+
+h1,
+.parrafo-uno,
+.parrafo-tres,
+.mi-perfildos {
+    font-family: var(--fuente-decorativa);
+    color: #000;
+}
+
+/* boton hamburguesa - oculta en escritorio */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    margin: 10px auto 0;
+
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background-color: #fff;
+    display: block;
+}
+
+.nav-menu {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    gap: 14px;
+    display: flex;
+    text-decoration: none;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: nowrap;
+}
+
+.nav-menu a {
+    background-color: rgba(29, 67, 238, 0.719);
+    border: 2px solid #000000a1;
+    border-radius: 35px;
+    color: #fff;
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 0.5rem 1rem;
+    display: inline-block;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+
+}
+
+.nav-menu a:hover {
+    color: var(--color-hover);
+    transform: scale(1.2);
+
+    transform: scale(1.08);
+    background-color: #000;
+    color: #ffc125;
+}
+
+header .nav-menu li a:active {
+    background-color: #ff0000;
+    color: var(--color-texto-oscuro);
+}
+
+.primera-lista a:hover {
+    background-color: #000;
+    color: #ffc125;
+}
+
+/* =========================================
+   3. SECCIONES PRINCIPALES (PRESENTACIÓN)
+   ========================================= */
+
+.parrafo-dos {
+    text-align: center;
+    color: purple;
+    font-family: "Agrave Pro", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px 15px;
+}
+
+section {
+    flex: 1 1 280px;
+    max-width: 380px;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#presentacion {
+    border: 3px solid #e5ff00;
+}
+
+#perfil {
+    border: 3px solid blue;
+}
+
+.mi-intereses {
+    color: #f80000;
+    border: 3px solid red;
+}
+
+.quien-soy {
+    color: yellow;
+    display: inline-block;
+    border-bottom: 3px solid yellow;
+}
+
+.mi-perfil {
+    color: rgb(33, 33, 235);
+    display: inline-block;
+    border-bottom: 3px solid blue;
+}
+
+.titulo-intereses {
+    display: inline-block;
+    border-bottom: 3px solid red;
+}
+
+/* =========================================
+   4. HERRAMIENTAS Y PROYECTOS
+   ========================================= */
+#lista{
+    padding: 16px;
+}
+.herramientas {
+    color: rgb(255, 59, 45);
+    display: block;
+    width: fit-content;
+    margin: 0 auto 15px;
+    border-bottom: 3px solid rgb(255, 59, 45);
+
+}
+
+.segunda-lista {
+    text-decoration: none;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 15px 18px;
+    background: #ff70f3;
+    border: 3px solid;
+    background: linear-gradient(0deg, rgba(255, 112, 243, 1) 0%, rgba(253, 187, 45, 1) 100%);
+    border-radius: 20px;
+    flex-direction: row;
+    justify-content: space-around;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+
+}
+
+.segunda-lista ol {
+    padding-left: 20px;
+}
+
+.segunda-lista > li {
+    list-style: none;  /*<---- Quitamos los puntos que tenia */
+}
+
+#proyecto li {
+    list-style: none; /*<---- Quitamos los puntos que tenia */
+}
+
+.proyecto {
+    max-width: 700px;
+    width: calc(100% - 32px);
+    margin: 25px auto;
+    padding: 20px;
+    border-radius: 15px;
+    border: 3px solid #000;
+    background: radial-gradient(circle, rgba(237, 202, 126, 1) 0%, rgba(252, 70, 107, 1) 100%);
+}
+
+.titulo-proyecto {
+    color: green;
+    display: inline-block;
+    border-bottom: 3px solid green;
+}
+
+.imagen-proyecto {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 12px auto 0;
+    border-radius: 10px;
+}
+
+/* =========================================
+   5. CONTACTOS Y PIE DE PÁGINA
+   ========================================= */
+
+#Contactos {
+    max-width: 900px;
+    word-break: break-word; /* <--- hace ue el email se parta si queda largo o no cabe */
+    width: calc(100% - 32px);
+    margin: 50px auto;
+    padding: 20px;
+    background: linear-gradient(0deg, rgba(24, 13, 224, 1) 0%, rgba(253, 187, 45, 1) 100%);
+    border-radius: 35px;
+    border: 3px solid #000;
+}
+
+.titulo-contacto {
+    color: purple;
+    text-align: center;
+    margin: 0;
+}
+
+.contactos {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+
+.ultimo-texto {
+    text-align: center;
+}
+
+/* =========================================
+   6. RESPONSIVE (TABLET Y MÓVIL)
+   ========================================= */
+
+/* ==================== 2. TABLET (hasta 1024px) ==================== */
+@media (max-width: 1024px) {
+    section {
+        flex: 1 1 42%;
+        max-width: 48%;
+    }
+
+    .segunda-lista {
+        max-width: 90%;
+    }
+}
+
+/*media query para moviles */
+/* ==================== 3. MÓVIL (hasta 768px) ==================== */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+
+    }
+    header {
+        width: calc(100% - 24px);
+    }
+
+    .nav-menu.active {
+        display: flex;
+        width: 100%;
+    }
+
+    main {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    section {
+        flex: none;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .contactos {
+        flex-direction: column;
+    }
+
+    .nav-menu li {
+        border-top: none;
+    }
+
+    .nav-menu a {
+        display: block;
+        padding: 1rem;
+    }
+
+    .headerbar {
+        position: relative;
+    }
+
+    .proyecto,
+    #Contactos {
+        width: calc(100% - 24px);
+    }
+
+
+    section.hero {
+        width: calc(100% - 24px);
+        padding: 24px 18px;
+    }
+
+    .hero-titulo {
+        font-size: 1.5rem;
+    }
+
+}
