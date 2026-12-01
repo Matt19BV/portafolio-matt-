@@ -57,7 +57,7 @@ a {
 
 section.hero {
     max-width: 900px;
-    width: calc(100% - 32px);
+    width: calc(100% - 32px); /* <--- Ocupa todo el ancho menos 32px para dejar márgenes a los lados */
     margin: 25px auto 30px;
     padding: 36px 28px;
     border-radius: 30px;
@@ -81,7 +81,7 @@ section.hero {
 
 .hero-titulo {
     font-family: var(--fuente-decorativa);
-    font-size: 2rem;
+    font-size: 1.5rem;
     color: blue;
     margin-bottom: 12px;
 }
@@ -98,13 +98,13 @@ section.hero {
     justify-content: center;
     align-items: center;
     gap: 16px;
-    flex-wrap: wrap;
+    flex-wrap: wrap; /* <--- Permite que bajen de línea si no caben en pantallas estrechas */
 }
 
 .btn-hero {
     padding: 0.65rem 1.4rem;
     border-radius: 35px;
-    font-weight: bold;
+    font-weight: bold; /* <--- Texto en negrita */
     border: 2px solid #000;
     display: inline-block;
     transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
@@ -133,14 +133,12 @@ section.hero {
 header {
     margin: 20px auto;
     max-width: 900px;
-    width: calc(100% - 32px);
     background: linear-gradient(to bottom, #ffc125, #20b2aa);
     border-radius: 35px;
 }
 
 .header-container {
     max-width: 1200px;
-    margin: 0 auto;
     padding: 0.5rem 1rem;
     display: flex;
     flex-direction: column;
@@ -150,7 +148,6 @@ header {
 .logo {
     text-align: center;
     color: blue;
-    font-size: 1.5rem;
     font-weight: bold;
 }
 
