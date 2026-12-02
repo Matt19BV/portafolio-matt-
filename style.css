@@ -30,6 +30,7 @@ body {
     line-height: 1.6; /*define el espaciado entre líneas del texto para mejorar la legibilidad */
 
 }
+
 /* fondo de la pagia IA */
 body::before {
     content: "";
@@ -62,7 +63,7 @@ section.hero {
     border: 3px solid #000;
     background: linear-gradient(135deg, rgba(255, 193, 37, 0.92), rgba(32, 178, 170, 0.92));
     text-align: center;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25); /* <--sombra de la seccion */
 }
 
 .hero-etiqueta {
@@ -71,7 +72,7 @@ section.hero {
     background-color: white;
     color: black;
     font-size: 0.85rem;
-    font-weight: bold;
+    font-weight: bold; /* <--- negrilla al texto */
     padding: 0.3rem 0.9rem;
     border-radius: 20px;
     margin-bottom: 12px;
@@ -79,7 +80,6 @@ section.hero {
 
 .hero-titulo {
     font-family: var(--fuente-decorativa);
-    font-size: 1.5rem;
     color: blue;
     margin-bottom: 12px;
 }
@@ -382,7 +382,7 @@ section {
 /* ==================== 2. TABLET (hasta 1024px) ==================== */
 @media (max-width: 1024px) {
     section {
-        flex: 1 1 42%; /* <--- Base flexible de ~42% para acomodar dos por fila */
+        flex: 1 1 42%;
         max-width: 48%;
     }
 
