@@ -104,7 +104,6 @@ section.hero {
     border-radius: 35px;
     font-weight: bold; /* <--- Texto en negrita */
     border: 2px solid #000;
-    display: inline-block;
     transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
