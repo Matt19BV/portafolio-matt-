@@ -30,7 +30,7 @@ body {
     line-height: 1.6; /*define el espaciado entre líneas del texto para mejorar la legibilidad */
 
 }
-
+/* fondo de la pagia IA */
 body::before {
     content: "";
     position: fixed;
