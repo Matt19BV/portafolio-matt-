@@ -382,7 +382,7 @@ section {
 /* ==================== 2. TABLET (hasta 1024px) ==================== */
 @media (max-width: 1024px) {
     section {
-        flex: 1 1 42%;
+        flex: 1 1 42%; /* <--- Base flexible de ~42% para acomodar dos por fila */
         max-width: 48%;
     }
 
