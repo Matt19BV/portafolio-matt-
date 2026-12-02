@@ -198,9 +198,8 @@ h1,
     border-radius: 35px;
     color: #fff;
     text-decoration: none;
-    white-space: nowrap;
+    white-space: nowrap; /* <--- Mantiene el texto del botón en una sola línea */
     padding: 0.5rem 1rem;
-    display: inline-block; /* <--- Mantiene el texto del botón en una sola línea */
     transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
