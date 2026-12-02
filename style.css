@@ -56,7 +56,6 @@ a {
 
 section.hero {
     max-width: 900px;
-    width: calc(100% - 32px); /* <--- Ocupa todo el ancho menos 32px para dejar márgenes a los lados */
     margin: 25px auto 30px;
     padding: 36px 28px;
     border-radius: 30px;
